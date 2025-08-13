@@ -13,15 +13,14 @@ body {
   overflow: hidden;
 }
 
-/* Neon pixel grid overlay */
 body::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
     repeating-linear-gradient(0deg, #A020F033 0px, #A020F033 1px, transparent 1px, transparent 40px),
-    repeating-linear-gradient(90deg, #A020F033 0px, #A020F033 1px, transparent 1px, transparent 40px),
-    url("https://i.imgur.com/7yUvePI.png") repeat center center;
+    repeating-linear-gradient(90deg, #A020F033 0px, #A020F033 1px, transparent 1px, transparent 40px);
+  /* Removed the pixel art img background */
   opacity: 0.18;
   z-index: 0;
 }
@@ -229,5 +228,6 @@ h2 {
   filter: drop-shadow(0 0 4px #A020F0);
   color: #FFD700;
 }
+
 
 /*
